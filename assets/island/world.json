@@ -1,0 +1,13 @@
+{
+  "tileSize": 16,
+  "tiles": [
+    128,
+    96
+  ],
+  "pixels": [
+    2048,
+    1536
+  ],
+  "source": "https://kenney.nl/assets/roguelike-rpg-pack",
+  "license": "CC0"
+}

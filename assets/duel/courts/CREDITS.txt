@@ -1,0 +1,11 @@
+Battlefield art
+
+A1–A6 are pixel-sized renders of Cassette Beasts scenes by Bytten Studio:
+BattleMeadow, BattleSnow (at night), BattleCave, BattleMall, BattleStation,
+and BattleSpaceworld. Rendered from the original geometry, sprites, and lights.
+
+B1, B3, B4 and B5 use the meadow, icecave, volcanocave and beach artwork
+from the game's existing Pokémon Showdown background collection.
+B2 and B6 use the Tuxemon bridge and night forest artwork.
+The original credits and licenses are in ../../battlefields/CREDITS.txt.
+All twelve illustrations are resized and palette-reduced for this battle view.

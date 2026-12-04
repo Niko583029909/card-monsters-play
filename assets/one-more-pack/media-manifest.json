@@ -1,0 +1,273 @@
+{
+  "font": "Jersey10-Regular.ttf",
+  "fontBytes": 76634,
+  "audio": [
+    {
+      "file": "CardFlip.wav",
+      "samples": 7432,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.16852607709750567
+    },
+    {
+      "file": "CardPut.wav",
+      "samples": 5179,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.11743764172335601
+    },
+    {
+      "file": "CardTake.wav",
+      "samples": 4583,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.10392290249433106
+    },
+    {
+      "file": "cash_register.wav",
+      "samples": 63911,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 1.4492290249433106
+    },
+    {
+      "file": "coin_flip.wav",
+      "samples": 37909,
+      "channels": 1,
+      "rate": 44100,
+      "duration": 0.8596145124716553
+    },
+    {
+      "file": "coin_land.wav",
+      "samples": 24696,
+      "channels": 1,
+      "rate": 44100,
+      "duration": 0.56
+    },
+    {
+      "file": "Drag1.wav",
+      "samples": 22462,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.5093424036281179
+    },
+    {
+      "file": "Drag2.wav",
+      "samples": 16889,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.3829705215419501
+    },
+    {
+      "file": "Drag3.wav",
+      "samples": 10885,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.24682539682539684
+    },
+    {
+      "file": "Explosion.wav",
+      "samples": 326319,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 7.399523809523809
+    },
+    {
+      "file": "foil.wav",
+      "samples": 103327,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 2.343015873015873
+    },
+    {
+      "file": "GodReveal.wav",
+      "samples": 506698,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 11.489750566893424
+    },
+    {
+      "file": "letter_send.wav",
+      "samples": 12582,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.28530612244897957
+    },
+    {
+      "file": "money.wav",
+      "samples": 55472,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 1.2578684807256235
+    },
+    {
+      "file": "Notification.wav",
+      "samples": 13432,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.30458049886621313
+    },
+    {
+      "file": "OpenmachineCardThrow.wav",
+      "samples": 27648,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.626938775510204
+    },
+    {
+      "file": "PigBreak.wav",
+      "samples": 50100,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 1.1360544217687074
+    },
+    {
+      "file": "PigHit.wav",
+      "samples": 13429,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.3045124716553288
+    },
+    {
+      "file": "PortalOpening.wav",
+      "samples": 253555,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 5.749546485260771
+    },
+    {
+      "file": "scissor.wav",
+      "samples": 69548,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 1.5770521541950113
+    },
+    {
+      "file": "ScreamReverse.wav",
+      "samples": 267188,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 6.058684807256236
+    },
+    {
+      "file": "SellmachineCardThrow.wav",
+      "samples": 10956,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.24843537414965985
+    },
+    {
+      "file": "small_explosion.wav",
+      "samples": 87562,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 1.985532879818594
+    },
+    {
+      "file": "SpaceAmbiance.wav",
+      "samples": 19643517,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 445.4312244897959
+    },
+    {
+      "file": "SpaceCardReveal.wav",
+      "samples": 10377,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.23530612244897958
+    },
+    {
+      "file": "stamp.wav",
+      "samples": 12304,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.27900226757369617
+    },
+    {
+      "file": "success.wav",
+      "samples": 35523,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.8055102040816327
+    },
+    {
+      "file": "Tap.wav",
+      "samples": 4145,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.09399092970521541
+    },
+    {
+      "file": "Typing.wav",
+      "samples": 230377,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 5.223968253968254
+    },
+    {
+      "file": "upgrade_wall.wav",
+      "samples": 4655,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 0.10555555555555556
+    },
+    {
+      "file": "Whisper.wav",
+      "samples": 342325,
+      "channels": 2,
+      "rate": 44100,
+      "duration": 7.762471655328798
+    }
+  ],
+  "music": [
+    {
+      "file": "LAKEY INSPIRED - Better Days.mp3",
+      "bytes": 9413097
+    },
+    {
+      "file": "LAKEY INSPIRED - Chill Day.mp3",
+      "bytes": 10735413
+    },
+    {
+      "file": "LAKEY INSPIRED - Days Like These.mp3",
+      "bytes": 7860289
+    },
+    {
+      "file": "LAKEY INSPIRED - Golden Hour.mp3",
+      "bytes": 3874344
+    },
+    {
+      "file": "LAKEY INSPIRED - In My Dreams.mp3",
+      "bytes": 11122289
+    },
+    {
+      "file": "LAKEY INSPIRED - Monroe.mp3",
+      "bytes": 7429308
+    },
+    {
+      "file": "LAKEY INSPIRED - Street Dreams.mp3",
+      "bytes": 6563464
+    },
+    {
+      "file": "LAKEY INSPIRED - The Process.mp3",
+      "bytes": 9224826
+    }
+  ],
+  "sourceShaders": [
+    "CardDistortion.gdshader",
+    "cosmic_cursor.gdshader",
+    "god_shader.gdshader",
+    "misstruck_glitch.gdshader",
+    "new_card_glow.gdshader",
+    "outline.gdshader",
+    "overlay_vignette.gdshader",
+    "pack_cracks.gdshader",
+    "peel_effect.gdshader",
+    "radial_refill.gdshader",
+    "RitualMaterialize.gdshader",
+    "silhouette_outline.gdshader",
+    "space.gdshader",
+    "text_glow.gdshader"
+  ]
+}

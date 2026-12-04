@@ -1,0 +1,10 @@
+Cassette Beasts, Bytten Studio
+
+Status panels, move-selection sheets, cursor and turn title banner from ui/battle.
+Elemental impact, lightning, cutting, flame, water and leaf animations
+from sprites/vfx/particles. Frames use their original Aseprite regions.
+Battle key, cursor, switching and hit sounds from sfx/ui and sfx/attacks.
+Adapted for pixel rendering and packed into an image atlas and audio sprite.
+
+The on-screen transport shell and keys are rendered from the original cassette_player and cassette_button meshes with their normal and focused palette textures. Slanted selectors use ui/buttons/battle_normal and battle_focus. The Simplified Chinese UI uses web subsets of the original Noto Sans SC Bold, copyright Adobe. See font-OFL.txt.
+The ink editions use the same mesh and sprite geometry in the game UI palette.

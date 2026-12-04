@@ -1,0 +1,1024 @@
+[
+  {
+    "source": ".godot/imported/AlertIcon.png-581291c1bbfc147e57fa07c498c96a00.ctex",
+    "name": "AlertIcon.webp",
+    "width": 33,
+    "height": 28,
+    "bytes": 166
+  },
+  {
+    "source": ".godot/imported/BACK_1.png-002c26270703ff2b7ff756703089239c.ctex",
+    "name": "BACK_1.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 65956
+  },
+  {
+    "source": ".godot/imported/BACK_2.png-b2861b2d76fbd31e9def878423f12fc0.ctex",
+    "name": "BACK_2.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 32876
+  },
+  {
+    "source": ".godot/imported/BACK_3.png-45faeecc4769cae25f8e0cbf1a818d61.ctex",
+    "name": "BACK_3.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 19402
+  },
+  {
+    "source": ".godot/imported/BACK_4.png-4fd17f775a5ad385b6f12863bb00c2cc.ctex",
+    "name": "BACK_4.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 27180
+  },
+  {
+    "source": ".godot/imported/BACK_5.png-6e01b07f6dd9cae15beaf46e6f815377.ctex",
+    "name": "BACK_5.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 73502
+  },
+  {
+    "source": ".godot/imported/BACK_6.png-821ed2ea9701b6a27afbb5b5b7c43f5c.ctex",
+    "name": "BACK_6.webp",
+    "width": 200,
+    "height": 280,
+    "bytes": 64780
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE.png-8e33bf4f3e1d990d72cb9ec7a820c66e.ctex",
+    "name": "BODY_SPRITE.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 5392
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_1.png-ae8a39118eb94a41a45c0cf9230f490b.ctex",
+    "name": "BODY_SPRITE_1.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 96286
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_2.png-0473a62d2fd0537af5fbaa487f26ebcf.ctex",
+    "name": "BODY_SPRITE_2.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 91864
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_3.png-c0bdcf97d6c5c16fb0e3241f8c7a70b7.ctex",
+    "name": "BODY_SPRITE_3.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 116444
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_4.png-058e5401fee6ca6e7165fea71f03983a.ctex",
+    "name": "BODY_SPRITE_4.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 117028
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_5.png-99244e9b048be26b8ba6cc49a4664a38.ctex",
+    "name": "BODY_SPRITE_5.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 97728
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_6.png-637f263add54bb08bf1d590047bb3d2d.ctex",
+    "name": "BODY_SPRITE_6.webp",
+    "width": 240,
+    "height": 271,
+    "bytes": 113282
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR.png-44896be205a78c3f0f5ee5c5df40e51f.ctex",
+    "name": "BODY_SPRITE_TEAR.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 398
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_1.png-4cf437e7374b153ba149c5bcd9fb943f.ctex",
+    "name": "BODY_SPRITE_TEAR_1.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 2878
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_2.png-d8ddb40a705dd921a0be303787685103.ctex",
+    "name": "BODY_SPRITE_TEAR_2.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 2684
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_3.png-990181482c87247d177578ac39b98094.ctex",
+    "name": "BODY_SPRITE_TEAR_3.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 3602
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_4.png-73b081db6da9a7832b2755baca0f6790.ctex",
+    "name": "BODY_SPRITE_TEAR_4.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 3136
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_5.png-89fd6d3d2aaca8e0ab37115739662e5c.ctex",
+    "name": "BODY_SPRITE_TEAR_5.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 3294
+  },
+  {
+    "source": ".godot/imported/BODY_SPRITE_TEAR_6.png-1efbc12cc7530a7a1fe7e6c15cb8e5f7.ctex",
+    "name": "BODY_SPRITE_TEAR_6.webp",
+    "width": 228,
+    "height": 9,
+    "bytes": 2328
+  },
+  {
+    "source": ".godot/imported/BOX_TRASH.png-d5ebc9edebd28eb369be6d2fb8a0bd7c.ctex",
+    "name": "BOX_TRASH.webp",
+    "width": 1500,
+    "height": 200,
+    "bytes": 7624
+  },
+  {
+    "source": ".godot/imported/Background.png-e8880a50f4091751eaed728281d3c21e.ctex",
+    "name": "Background.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 796
+  },
+  {
+    "source": ".godot/imported/BubbleLeft.png-f3596f426df51a5e34e4d1dc24155a3d.ctex",
+    "name": "BubbleLeft.webp",
+    "width": 105,
+    "height": 81,
+    "bytes": 118
+  },
+  {
+    "source": ".godot/imported/BubbleRight.png-3a497f618bfc0f26c97fa3de9ef4762b.ctex",
+    "name": "BubbleRight.webp",
+    "width": 105,
+    "height": 81,
+    "bytes": 118
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_BODY.png-dcba602162a85f66a9bec924c2017b29.ctex",
+    "name": "CARD_SELLER_BODY.webp",
+    "width": 300,
+    "height": 600,
+    "bytes": 1220
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_GLASS.png-3013f523ccf5eabae256c10667e1596d.ctex",
+    "name": "CARD_SELLER_GLASS.webp",
+    "width": 280,
+    "height": 490,
+    "bytes": 64
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_LIGHT1.png-8a4f235ef05f0a2dd4a8ea9791cd92b8.ctex",
+    "name": "CARD_SELLER_LIGHT1.webp",
+    "width": 54,
+    "height": 54,
+    "bytes": 168
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_LIGHT2.png-4e021e839169b54a86b04c8080a9b43a.ctex",
+    "name": "CARD_SELLER_LIGHT2.webp",
+    "width": 16,
+    "height": 28,
+    "bytes": 74
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_LIGHT3.png-652727a79a0deb14b378de5af144cd99.ctex",
+    "name": "CARD_SELLER_LIGHT3.webp",
+    "width": 28,
+    "height": 28,
+    "bytes": 74
+  },
+  {
+    "source": ".godot/imported/CARD_SELLER_SHADE.png-bfae37ad6a8f62fcf4b7130172cc8e74.ctex",
+    "name": "CARD_SELLER_SHADE.webp",
+    "width": 280,
+    "height": 490,
+    "bytes": 576
+  },
+  {
+    "source": ".godot/imported/COIN_1.png-a49566ce61414f6badeac9f9781f496d.ctex",
+    "name": "COIN_1.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 2292
+  },
+  {
+    "source": ".godot/imported/COIN_2.png-7357ff9917faeb1baa35649a79b10a5c.ctex",
+    "name": "COIN_2.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 11132
+  },
+  {
+    "source": ".godot/imported/COIN_3.png-ab82e7ff0f8e7bf0599b97d08d3ab24f.ctex",
+    "name": "COIN_3.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 2916
+  },
+  {
+    "source": ".godot/imported/COIN_4.png-3b18d0ca2ca45c1f1bdf7c553458338c.ctex",
+    "name": "COIN_4.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 10978
+  },
+  {
+    "source": ".godot/imported/COIN_5.png-a04d73bd2c8ee37d5f630148725ea7b6.ctex",
+    "name": "COIN_5.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 9314
+  },
+  {
+    "source": ".godot/imported/COIN_6.png-325c7cb6c0bb54f2945cf71a7838da99.ctex",
+    "name": "COIN_6.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 7214
+  },
+  {
+    "source": ".godot/imported/COIN_7.png-91cbcd073def0122356684dd99c0991d.ctex",
+    "name": "COIN_7.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 974
+  },
+  {
+    "source": ".godot/imported/CoinBlueGlow.png-db778180028f147cb248314d3c8ac5cf.ctex",
+    "name": "CoinBlueGlow.webp",
+    "width": 360,
+    "height": 360,
+    "bytes": 10970
+  },
+  {
+    "source": ".godot/imported/CursorDetail.png-f20dd306c5597123d4fa438f9a6ee885.ctex",
+    "name": "CursorDetail.webp",
+    "width": 22,
+    "height": 22,
+    "bytes": 150
+  },
+  {
+    "source": ".godot/imported/DESK.png-b96bd6401ad5ce7e06e105d5effd1b7a.ctex",
+    "name": "DESK.webp",
+    "width": 1372,
+    "height": 952,
+    "bytes": 12382
+  },
+  {
+    "source": ".godot/imported/FINAL_SCENE_BG.png-dca9de36edea774aa8bb60ad97ccb0e5.ctex",
+    "name": "FINAL_SCENE_BG.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 136
+  },
+  {
+    "source": ".godot/imported/ICON_256X256.png-80282143e7695ab120010b8e04e4808a.ctex",
+    "name": "ICON_256X256.webp",
+    "width": 256,
+    "height": 256,
+    "bytes": 37138
+  },
+  {
+    "source": ".godot/imported/ICON_ORIGINAL.png-cda4c7f198aca000047deac42e1fd864.ctex",
+    "name": "ICON_ORIGINAL.webp",
+    "width": 480,
+    "height": 542,
+    "bytes": 89170
+  },
+  {
+    "source": ".godot/imported/InspectArrowLeft.png-d8f26a7a746b74efa5a1e944914f6e88.ctex",
+    "name": "InspectArrowLeft.webp",
+    "width": 20,
+    "height": 32,
+    "bytes": 204
+  },
+  {
+    "source": ".godot/imported/InspectArrowRight.png-80e6d814ecee1c824401810edd95c84a.ctex",
+    "name": "InspectArrowRight.webp",
+    "width": 20,
+    "height": 32,
+    "bytes": 202
+  },
+  {
+    "source": ".godot/imported/LOGO_1.png-9f5492ef687c263ced8a49b3201ff48a.ctex",
+    "name": "LOGO_1.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 1814
+  },
+  {
+    "source": ".godot/imported/LOGO_2.png-5617c4a82c245660c245ceaf064c7af5.ctex",
+    "name": "LOGO_2.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 2672
+  },
+  {
+    "source": ".godot/imported/LOGO_3.png-d690c83d46c83317e09790cce9fea31f.ctex",
+    "name": "LOGO_3.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 45340
+  },
+  {
+    "source": ".godot/imported/LOGO_4.png-5786f0e07ed7cf8759aa0d2c45fcbde9.ctex",
+    "name": "LOGO_4.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 56588
+  },
+  {
+    "source": ".godot/imported/LOGO_5.png-1fba2d13a48382544f5e7a28758acd76.ctex",
+    "name": "LOGO_5.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 1694
+  },
+  {
+    "source": ".godot/imported/LOGO_6.png-e0b80becf160c03ab30dd1b67ca3e8bd.ctex",
+    "name": "LOGO_6.webp",
+    "width": 320,
+    "height": 166,
+    "bytes": 3940
+  },
+  {
+    "source": ".godot/imported/Magnet_Circle.png-d08833ddec479a34f0aaab9d32d8c90a.ctex",
+    "name": "Magnet_Circle.webp",
+    "width": 64,
+    "height": 64,
+    "bytes": 284
+  },
+  {
+    "source": ".godot/imported/OPENING_SPRITE.png-53bc7800c4b23a43b7beff7dff633774.ctex",
+    "name": "OPENING_SPRITE.webp",
+    "width": 400,
+    "height": 280,
+    "bytes": 18202
+  },
+  {
+    "source": ".godot/imported/OrderNotif.png-d0c93d7413f779275ee487cc1110814e.ctex",
+    "name": "OrderNotif.webp",
+    "width": 124,
+    "height": 58,
+    "bytes": 196
+  },
+  {
+    "source": ".godot/imported/OrderNotifDot.png-363b219b04056682e668c2fbdf96e105.ctex",
+    "name": "OrderNotifDot.webp",
+    "width": 14,
+    "height": 14,
+    "bytes": 94
+  },
+  {
+    "source": ".godot/imported/PACK_1.png-62452ef7de9cbd2b436b7532ccb7b609.ctex",
+    "name": "PACK_1.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 115156
+  },
+  {
+    "source": ".godot/imported/PACK_1_SPRITE_SHEET.png-057e52133e3b838db51dcacede71d6b9.ctex",
+    "name": "PACK_1_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 178580
+  },
+  {
+    "source": ".godot/imported/PACK_2.png-36a46f1c7c9e65d389762eea11e2b6ef.ctex",
+    "name": "PACK_2.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 108080
+  },
+  {
+    "source": ".godot/imported/PACK_2_SPRITE_SHEET.png-98a240c717bc6081a6317937ff790d1d.ctex",
+    "name": "PACK_2_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 419882
+  },
+  {
+    "source": ".godot/imported/PACK_3.png-d0151cff3a5d3b68a286273b7c4cec91.ctex",
+    "name": "PACK_3.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 137124
+  },
+  {
+    "source": ".godot/imported/PACK_3_SPRITE_SHEET.png-161afbcde0d5c62ed50017ca7ce91214.ctex",
+    "name": "PACK_3_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 499060
+  },
+  {
+    "source": ".godot/imported/PACK_4.png-413014eb11f7eff1517ebbd3062b223e.ctex",
+    "name": "PACK_4.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 135268
+  },
+  {
+    "source": ".godot/imported/PACK_4_SPRITE_SHEET.png-9a944fef3b2332fdb7c09ddcfe44ffbf.ctex",
+    "name": "PACK_4_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 236974
+  },
+  {
+    "source": ".godot/imported/PACK_5.png-2dda2baa255e8bfb12254f23a3fba51b.ctex",
+    "name": "PACK_5.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 117686
+  },
+  {
+    "source": ".godot/imported/PACK_5_SPRITE_SHEET.png-33d45ee693ae11a1d68f1bf1e8e7dc45.ctex",
+    "name": "PACK_5_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 1164796
+  },
+  {
+    "source": ".godot/imported/PACK_6.png-2d98f58a2c38ab91a9a252d573df3bfc.ctex",
+    "name": "PACK_6.webp",
+    "width": 240,
+    "height": 320,
+    "bytes": 126394
+  },
+  {
+    "source": ".godot/imported/PACK_6_SPRITE_SHEET.png-7432ee46e98f76cf66ce33796ef3d0d5.ctex",
+    "name": "PACK_6_SPRITE_SHEET.webp",
+    "width": 1800,
+    "height": 560,
+    "bytes": 1341430
+  },
+  {
+    "source": ".godot/imported/PACK_GOD.png-c328e68bd93823f87f428cd8e6884584.ctex",
+    "name": "PACK_GOD.webp",
+    "width": 1210,
+    "height": 1080,
+    "bytes": 16976
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_BAR.png-c4992b1ac66305baeaa74e494b5c7f58.ctex",
+    "name": "PACK_OPENER_BAR.webp",
+    "width": 158,
+    "height": 14,
+    "bytes": 70
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_BODY.png-f777b1aab25055ac7cca8dbc569ddb04.ctex",
+    "name": "PACK_OPENER_BODY.webp",
+    "width": 300,
+    "height": 610,
+    "bytes": 2400
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_GLASS.png-8963d7ce985e2aed931982cae101329e.ctex",
+    "name": "PACK_OPENER_GLASS.webp",
+    "width": 240,
+    "height": 450,
+    "bytes": 102
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_LIGHT1.png-64b48a04b3693f7457f7edb264a1cfe2.ctex",
+    "name": "PACK_OPENER_LIGHT1.webp",
+    "width": 142,
+    "height": 62,
+    "bytes": 252
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_LIGHT2.png-5da6939b5f0c9d0ef587d61e5124667f.ctex",
+    "name": "PACK_OPENER_LIGHT2.webp",
+    "width": 22,
+    "height": 22,
+    "bytes": 70
+  },
+  {
+    "source": ".godot/imported/PACK_OPENER_SHADE.png-d7a151435ff96694712b3e3c0003a52d.ctex",
+    "name": "PACK_OPENER_SHADE.webp",
+    "width": 240,
+    "height": 450,
+    "bytes": 460
+  },
+  {
+    "source": ".godot/imported/Phone.png-7f7323f1499bf8bf928239b74f4f4e22.ctex",
+    "name": "Phone.webp",
+    "width": 147,
+    "height": 280,
+    "bytes": 390
+  },
+  {
+    "source": ".godot/imported/PhoneChatState.png-29e8ea9bf01e95c18c685b2aa09b2e62.ctex",
+    "name": "PhoneChatState.webp",
+    "width": 147,
+    "height": 280,
+    "bytes": 760
+  },
+  {
+    "source": ".godot/imported/PhoneChatStateEmpty.png-20517b5c93c52b303e3275df19ccd6a7.ctex",
+    "name": "PhoneChatStateEmpty.webp",
+    "width": 147,
+    "height": 280,
+    "bytes": 704
+  },
+  {
+    "source": ".godot/imported/PhoneGlow.png-5dd574660948d387509a0810f6b2629e.ctex",
+    "name": "PhoneGlow.webp",
+    "width": 243,
+    "height": 376,
+    "bytes": 3544
+  },
+  {
+    "source": ".godot/imported/SendButton.png-b5e4097c7ad39e28118536b0114cc73d.ctex",
+    "name": "SendButton.webp",
+    "width": 21,
+    "height": 21,
+    "bytes": 132
+  },
+  {
+    "source": ".godot/imported/SliderBase.png-3552fa074648af1df3704f7f369fa00f.ctex",
+    "name": "SliderBase.webp",
+    "width": 522,
+    "height": 106,
+    "bytes": 1028
+  },
+  {
+    "source": ".godot/imported/SliderKnob.png-48b6b4fe0ee251243a4ca6990defa805.ctex",
+    "name": "SliderKnob.webp",
+    "width": 23,
+    "height": 24,
+    "bytes": 162
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE.png-a3c2acf7c46d4975e41ef6f7457c96f9.ctex",
+    "name": "TOP_SPRITE.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 1776
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_1.png-6cd1204b7b721998f4778a9b1b31b528.ctex",
+    "name": "TOP_SPRITE_1.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 21698
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_2.png-954fefe67c11fcd35895e313d5b031b5.ctex",
+    "name": "TOP_SPRITE_2.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 19568
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_3.png-5a5528dac3f8df91565c809337d3bdd1.ctex",
+    "name": "TOP_SPRITE_3.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 25832
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_4.png-b2c4a73f33d23404e2da17235cf830e0.ctex",
+    "name": "TOP_SPRITE_4.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 23036
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_5.png-394a462734f96b4b9eb82a5b0b974062.ctex",
+    "name": "TOP_SPRITE_5.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 24618
+  },
+  {
+    "source": ".godot/imported/TOP_SPRITE_6.png-34c10f0db5a5c77b83946686315554d9.ctex",
+    "name": "TOP_SPRITE_6.webp",
+    "width": 240,
+    "height": 59,
+    "bytes": 17664
+  },
+  {
+    "source": ".godot/imported/album_1.png-72706aa16176ddd5214bad911052bd45.ctex",
+    "name": "album_1.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 188
+  },
+  {
+    "source": ".godot/imported/album_2.png-9464afddbb8f739f9bc517a3af4107c7.ctex",
+    "name": "album_2.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 3860
+  },
+  {
+    "source": ".godot/imported/album_3.png-0562a68cb0e79730007dd53d4ebc2a85.ctex",
+    "name": "album_3.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 1854
+  },
+  {
+    "source": ".godot/imported/album_4.png-85cfc4981b01d7bea06292a10938a785.ctex",
+    "name": "album_4.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 8686
+  },
+  {
+    "source": ".godot/imported/case.png-66052401f4957ef7264f93a4465837a7.ctex",
+    "name": "case.webp",
+    "width": 154,
+    "height": 180,
+    "bytes": 1046
+  },
+  {
+    "source": ".godot/imported/case_glass.png-a6ce0833667542e9ec737dc9288502ba.ctex",
+    "name": "case_glass.webp",
+    "width": 150,
+    "height": 176,
+    "bytes": 382
+  },
+  {
+    "source": ".godot/imported/coin_grandpa_back.png-8f8261f9b9a4a5e956ba4c83e8f7193a.ctex",
+    "name": "coin_grandpa_back.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 790
+  },
+  {
+    "source": ".godot/imported/coin_grandpa_front.png-bcc66b41b844f4570c4377d9e8ea9994.ctex",
+    "name": "coin_grandpa_front.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 908
+  },
+  {
+    "source": ".godot/imported/coin_locked.png-749540213668a5cc43a4055c2815ce80.ctex",
+    "name": "coin_locked.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 574
+  },
+  {
+    "source": ".godot/imported/coin_misstruck_back.png-d8f63ad663f2d43865961a989e1360aa.ctex",
+    "name": "coin_misstruck_back.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 906
+  },
+  {
+    "source": ".godot/imported/coin_misstruck_front.png-b3e9552a16ee2f8536480bd60eebff53.ctex",
+    "name": "coin_misstruck_front.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 974
+  },
+  {
+    "source": ".godot/imported/cursor_left.png-e9c6471acc802fb798c5c780c421dcfa.ctex",
+    "name": "cursor_left.webp",
+    "width": 38,
+    "height": 35,
+    "bytes": 278
+  },
+  {
+    "source": ".godot/imported/cursor_normal.png-e0f11643dfa7dbb6b2e4b1c303f6e14c.ctex",
+    "name": "cursor_normal.webp",
+    "width": 38,
+    "height": 35,
+    "bytes": 250
+  },
+  {
+    "source": ".godot/imported/cursor_right.png-789b689bcebeea141fc2b0c8076789fb.ctex",
+    "name": "cursor_right.webp",
+    "width": 38,
+    "height": 35,
+    "bytes": 290
+  },
+  {
+    "source": ".godot/imported/dashed_lines.png-6a31d4de86bfb9110ee9edf45ff84923.ctex",
+    "name": "dashed_lines.webp",
+    "width": 250,
+    "height": 64,
+    "bytes": 200
+  },
+  {
+    "source": ".godot/imported/discord_button.png-5d6792237e5fff948d494f53e185bf7f.ctex",
+    "name": "discord_button.webp",
+    "width": 330,
+    "height": 150,
+    "bytes": 504
+  },
+  {
+    "source": ".godot/imported/env_body.png-72ee3ed84b7624a6ff0802d2349c762c.ctex",
+    "name": "env_body.webp",
+    "width": 404,
+    "height": 164,
+    "bytes": 138
+  },
+  {
+    "source": ".godot/imported/env_body.png-b0b300cddd488ff9d60943e47a697eb1.ctex",
+    "name": "env_body.webp",
+    "width": 404,
+    "height": 164,
+    "bytes": 140
+  },
+  {
+    "source": ".godot/imported/env_flap.png-1f44d46f40f253f68d3b83b7e0eb2f60.ctex",
+    "name": "env_flap.webp",
+    "width": 400,
+    "height": 38,
+    "bytes": 506
+  },
+  {
+    "source": ".godot/imported/env_flap.png-31c5e711b2f84ea0291c35ef7bcf555f.ctex",
+    "name": "env_flap.webp",
+    "width": 400,
+    "height": 38,
+    "bytes": 510
+  },
+  {
+    "source": ".godot/imported/env_flap_inner.png-936c5e822c9cf245bad98d29ddc55c67.ctex",
+    "name": "env_flap_inner.webp",
+    "width": 400,
+    "height": 38,
+    "bytes": 600
+  },
+  {
+    "source": ".godot/imported/env_flap_inner.png-ef473706d294ae533447b5a76bc1b3dd.ctex",
+    "name": "env_flap_inner.webp",
+    "width": 400,
+    "height": 38,
+    "bytes": 600
+  },
+  {
+    "source": ".godot/imported/env_mouth.png-600678cb3055f2c5b35b6c08027b9af0.ctex",
+    "name": "env_mouth.webp",
+    "width": 400,
+    "height": 40,
+    "bytes": 306
+  },
+  {
+    "source": ".godot/imported/env_mouth.png-c4a8c872c0e99859e43940b825662c0b.ctex",
+    "name": "env_mouth.webp",
+    "width": 400,
+    "height": 40,
+    "bytes": 306
+  },
+  {
+    "source": ".godot/imported/env_pocket.png-8da652b59ed408a5d197dba01ebeec4e.ctex",
+    "name": "env_pocket.webp",
+    "width": 400,
+    "height": 160,
+    "bytes": 3102
+  },
+  {
+    "source": ".godot/imported/env_pocket.png-9e70cc13b62f6ab5739cf22f9b21db6a.ctex",
+    "name": "env_pocket.webp",
+    "width": 400,
+    "height": 160,
+    "bytes": 3012
+  },
+  {
+    "source": ".godot/imported/env_seal.png-5bd21ff9cb7067e529c62badaa6403b9.ctex",
+    "name": "env_seal.webp",
+    "width": 30,
+    "height": 30,
+    "bytes": 248
+  },
+  {
+    "source": ".godot/imported/env_seal.png-8ad6397e818618445558cf34e946b70d.ctex",
+    "name": "env_seal.webp",
+    "width": 34,
+    "height": 48,
+    "bytes": 158
+  },
+  {
+    "source": ".godot/imported/errors_paper.png-69934788a88b59db43b1c1f138f0df2e.ctex",
+    "name": "errors_paper.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 6056
+  },
+  {
+    "source": ".godot/imported/errors_tape.png-d9c3f062a822c688eb8087d66f3be619.ctex",
+    "name": "errors_tape.webp",
+    "width": 692,
+    "height": 932,
+    "bytes": 1802
+  },
+  {
+    "source": ".godot/imported/exit_button.png-29d44bbaeacd72034f00bb36ac54e1ba.ctex",
+    "name": "exit_button.webp",
+    "width": 300,
+    "height": 328,
+    "bytes": 1000
+  },
+  {
+    "source": ".godot/imported/feedback_button.png-30ad986f566afbaac4602e041106c638.ctex",
+    "name": "feedback_button.webp",
+    "width": 330,
+    "height": 150,
+    "bytes": 590
+  },
+  {
+    "source": ".godot/imported/icon_upg_cmult.png-f5e56f9f8c3bd71190312a41169e7f14.ctex",
+    "name": "icon_upg_cmult.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 238
+  },
+  {
+    "source": ".godot/imported/icon_upg_ctime.png-8d457c2b86cc63fff5c7b542709cb26f.ctex",
+    "name": "icon_upg_ctime.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 220
+  },
+  {
+    "source": ".godot/imported/icon_upg_daily.png-eb0b8db2d45524fca3789544b29341f1.ctex",
+    "name": "icon_upg_daily.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 252
+  },
+  {
+    "source": ".godot/imported/icon_upg_luck.png-c323f7820854827861fbe9215aba7b9a.ctex",
+    "name": "icon_upg_luck.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 322
+  },
+  {
+    "source": ".godot/imported/icon_upg_opener.png-60179a925b169c0db5a599634c7baec3.ctex",
+    "name": "icon_upg_opener.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 344
+  },
+  {
+    "source": ".godot/imported/icon_upg_payout.png-e8c8742bfab2e988c4b710c92acac25c.ctex",
+    "name": "icon_upg_payout.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 292
+  },
+  {
+    "source": ".godot/imported/icon_upg_piggy.png-0e7970d180124a68900de769296aa925.ctex",
+    "name": "icon_upg_piggy.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 272
+  },
+  {
+    "source": ".godot/imported/icon_upg_poly.png-6fea59dc28620e694946566f84133976.ctex",
+    "name": "icon_upg_poly.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 286
+  },
+  {
+    "source": ".godot/imported/icon_upg_recy.png-886cda3a422f3fc5fb5c318f5da2d52a.ctex",
+    "name": "icon_upg_recy.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 404
+  },
+  {
+    "source": ".godot/imported/icon_upg_seller.png-839c6ba701ceefb8e89d17bcb146fe28.ctex",
+    "name": "icon_upg_seller.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 354
+  },
+  {
+    "source": ".godot/imported/icon_upg_sweep.png-ce50432ba56a305ea3adb0a5985bc41e.ctex",
+    "name": "icon_upg_sweep.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 268
+  },
+  {
+    "source": ".godot/imported/icon_upg_trade.png-f741c439003cf4393a2bf1de80b3e9dd.ctex",
+    "name": "icon_upg_trade.webp",
+    "width": 48,
+    "height": 48,
+    "bytes": 370
+  },
+  {
+    "source": ".godot/imported/menu_btn_card.png-a20da86aa0e5c3819d56fc0e0ff96b13.ctex",
+    "name": "menu_btn_card.webp",
+    "width": 64,
+    "height": 64,
+    "bytes": 274
+  },
+  {
+    "source": ".godot/imported/menu_btn_card_hover.png-15180581186640bf96f02d7e1ca54c32.ctex",
+    "name": "menu_btn_card_hover.webp",
+    "width": 64,
+    "height": 64,
+    "bytes": 274
+  },
+  {
+    "source": ".godot/imported/money_bill.png-50e076826b55b79756ed6f77e64552b4.ctex",
+    "name": "money_bill.webp",
+    "width": 23,
+    "height": 13,
+    "bytes": 144
+  },
+  {
+    "source": ".godot/imported/new_game_button.png-5395a8f84c62b127391c133da9b1e933.ctex",
+    "name": "new_game_button.webp",
+    "width": 300,
+    "height": 328,
+    "bytes": 1502
+  },
+  {
+    "source": ".godot/imported/paper_grain.png-babb43d7e1425079e85d2dd3d03bb1fd.ctex",
+    "name": "paper_grain.webp",
+    "width": 825,
+    "height": 1024,
+    "bytes": 865504
+  },
+  {
+    "source": ".godot/imported/pig1.png-645c9c4f44631d4a082fa5d013aab5d5.ctex",
+    "name": "pig1.webp",
+    "width": 201,
+    "height": 171,
+    "bytes": 1554
+  },
+  {
+    "source": ".godot/imported/pig2.png-4382973ce642f74b39661c49018173ec.ctex",
+    "name": "pig2.webp",
+    "width": 201,
+    "height": 171,
+    "bytes": 1762
+  },
+  {
+    "source": ".godot/imported/pig3.png-0b1b4506b71ebff795f2a82e7c7a5f21.ctex",
+    "name": "pig3.webp",
+    "width": 201,
+    "height": 171,
+    "bytes": 2006
+  },
+  {
+    "source": ".godot/imported/pig4.png-516281e9840b8c33770f61fd77812e06.ctex",
+    "name": "pig4.webp",
+    "width": 201,
+    "height": 171,
+    "bytes": 2246
+  },
+  {
+    "source": ".godot/imported/pig5.png-71c6db4b6bdaf5ce19e5608d1eff137a.ctex",
+    "name": "pig5.webp",
+    "width": 201,
+    "height": 171,
+    "bytes": 2414
+  },
+  {
+    "source": ".godot/imported/postit.png-e6339e72bea3a19a7615baa2c5d03353.ctex",
+    "name": "postit.webp",
+    "width": 132,
+    "height": 128,
+    "bytes": 924
+  },
+  {
+    "source": ".godot/imported/resume_button.png-18d5a898628d0265f31ac9efcc2e009e.ctex",
+    "name": "resume_button.webp",
+    "width": 300,
+    "height": 328,
+    "bytes": 1336
+  },
+  {
+    "source": ".godot/imported/scissor.png-a3227ba3ea1451f3ca8775ab25102021.ctex",
+    "name": "scissor.webp",
+    "width": 70,
+    "height": 25,
+    "bytes": 238
+  }
+]

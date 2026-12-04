@@ -1,0 +1,51 @@
+Pokémon Showdown battle backgrounds
+https://github.com/smogon/pokemon-showdown-client/tree/master/play.pokemonshowdown.com/fx
+The following files are unmodified copies of bg-<name>.png.
+beach, beachshore, city, dampcave, desert, earthycave, forest, icecave, meadow, mountain, river, route, thunderplains, volcanocave
+
+Tuxemon pixel battlefields
+https://github.com/Tuxemon/Tuxemon/tree/development/mods/tuxemon/gfx/ui/combat
+Credits and licenses as listed in the original project at https://github.com/Tuxemon/Tuxemon/blob/development/ATTRIBUTIONS.md
+
+training-court.png — unmodified bridge_background.png
+* ["bridge_background.png"]
+Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+sea-cliff.png — unmodified cliff_background.png
+* ["cliff_background.png"](https://wiki.tuxemon.org/File:Cliff_battle,_compiled.png)
+Adapted by Sanglorian from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+canyon.png — unmodified canyon_background.png
+* ["canyon_background.png"]
+Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+tall-grass.png — unmodified grass_background.png
+* ["grass_background.png"]
+Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+moon-forest.png — unmodified night_forest_background.png
+* ["night_forest_background.png"]
+Adapted by Sanglorian from a sprite by ["Catch
+Challenger"](https://github.com/alphaonex86/CatchChallenger-datapack),
+is licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Changes made: Applied blue filter, night mode.
+
+flower-valley.png — unmodified valley_background.png
+* ["valley_background.png"]
+Adapted by JaskRendix from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+sunset.png — unmodified sunset_background.png
+* ["sunset_background.png"](https://wiki.tuxemon.org/File:Cloud_battle_2,_compiled_by_Bill.png)
+Adapted by Sanglorian from a sprite from the ["Superpowers Asset Packs"](https://github.com/sparklinlabs/superpowers-asset-packs),
+which is licensed under [CC-0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+snowy-forest.png — unmodified night_snow_background.png
+* ["night_snow_background.png"]
+is by [Leo](https://wiki.tuxemon.org/index.php?title=Leo), licensed under
+[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+Changes made: Applied blue filter, night mode.
